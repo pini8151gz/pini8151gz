@@ -1,6 +1,6 @@
 // Serves the static site straight from the GitHub repo (pinned commit) without a Git connection.
 // HTML is fetched here and returned as text/html; everything else is rewritten to jsDelivr in vercel.json.
-const SHA = '03a3e72c30544b305e7943fed0a02cb4711d0c15';
+const SHA = '243944279ad9c6ed366af387d8f983c1f64cea45';
 const SOURCES = [
   'https://cdn.jsdelivr.net/gh/pini8151gz/pini8151gz@' + SHA + '/bennylaufer/site/',
   'https://raw.githubusercontent.com/pini8151gz/pini8151gz/' + SHA + '/bennylaufer/site/',
